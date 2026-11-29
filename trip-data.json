@@ -1131,14 +1131,24 @@
  "preTrip": {
   "packingItems": [
    {
+    "id": "pack-tape",
+    "text": "肌肉繃帶（運動貼布）——仲未搵到",
+    "completed": false
+   },
+   {
+    "id": "todo-physio-dad",
+    "text": "爸爸嘅 physio 計劃（等爸爸自己安排）",
+    "completed": false
+   },
+   {
     "id": "todo-skiwear",
     "text": "滑雪服檢查：唔夠就網購比價（京東／淘寶／小紅書）",
-    "completed": false
+    "completed": true
    },
    {
     "id": "todo-passport",
     "text": "確認護照有效期（入境日本需 6 個月以上）",
-    "completed": false
+    "completed": true
    },
    {
     "id": "todo-esim",
@@ -1158,7 +1168,7 @@
    {
     "id": "todo-restaurants",
     "text": "已訂餐廳名單 send 俾 Kimi 補入行程",
-    "completed": false
+    "completed": true
    },
    {
     "id": "todo-hal-booking",
@@ -1168,62 +1178,62 @@
    {
     "id": "pack-base",
     "text": "保暖內衣（HEATTECH）＋抓絨中層——滑雪同市區都用得著",
-    "completed": false
+    "completed": true
    },
    {
     "id": "pack-skiwear",
     "text": "滑雪外層：雪服雪褲護目鏡手套——Tower base 有得租，決定租定自己帶",
-    "completed": false
+    "completed": true
    },
    {
     "id": "pack-boots",
     "text": "防水防滑靴（札幌／小樽雪地步道好滑，普通波鞋唔得）",
-    "completed": false
+    "completed": true
    },
    {
     "id": "pack-acc",
     "text": "冷帽＋頸巾＋耳罩＋可觸屏手套",
-    "completed": false
+    "completed": true
    },
    {
     "id": "pack-goggles",
     "text": "太陽眼鏡（雪地反光好刺眼，滑雪護目鏡唔通用）",
-    "completed": false
+    "completed": true
    },
    {
     "id": "pack-swim",
     "text": "泳衣（Mina-Mina Beach 室內造浪泳池要用；浸溫泉唔使）",
-    "completed": false
+    "completed": true
    },
    {
     "id": "pack-skin",
     "text": "潤膚露＋潤唇膏（北海道室內暖氣好乾）",
-    "completed": false
+    "completed": true
    },
    {
     "id": "pack-med",
     "text": "常用藥、退燒藥、膠布＋旅行保險（記得包滑雪意外）",
-    "completed": false
+    "completed": true
    },
    {
     "id": "pack-cash",
     "text": "日圓現金——Suage+ 等小店只收現金／PayPay",
-    "completed": false
+    "completed": true
    },
    {
     "id": "pack-plug",
     "text": "充電器＋轉插（日本係兩腳扁插，香港三腳要轉）",
-    "completed": false
+    "completed": true
    },
    {
     "id": "pack-heat",
     "text": "暖包（暖手用，當地便利店都有得買）",
-    "completed": false
+    "completed": true
    },
    {
     "id": "pack-mask",
     "text": "口罩＋潤喉糖（室內外溫差大）",
-    "completed": false
+    "completed": true
    }
   ],
   "preparationsExplicitlyMentioned": [],
